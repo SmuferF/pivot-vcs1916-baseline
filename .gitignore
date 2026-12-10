@@ -1,0 +1,13 @@
+# Instance data and outputs stay out of the repository
+*.xlsx
+*.xls
+*.csv
+*.txt
+*.png
+*.pdf
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
