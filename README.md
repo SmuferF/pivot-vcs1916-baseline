@@ -8,7 +8,7 @@ Each script reads the output of the one before it. Run them in this order, one i
 
 | # | Script | Version | What it does | Main output | MR1 / VM0034 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `PIVOT_Artemis_AGB.R` | 1.1 | Converts Artemis volumes to biomass and fits the Chapman-Richards curve (b0) per substratum | `_CR_curves.csv`, `_CR_models.csv` | MR1 5.1.2; PDD Tables 47–49 |
+| 1 | `Script1-PIVOT_Artemis_AGB.R` | 1.1 | Converts Artemis volumes to biomass and fits the Chapman-Richards curve (b0) per substratum | `_CR_curves.csv`, `_CR_models.csv` | MR1 5.1.2; PDD Tables 47–49 |
 | 2 | `PIVOT_BL_silviculture.R` | 1.4 | Applies the common-practice treatment schedule and weights by the instance composition | `_BL_volumes.csv`, `_BL_populations_yearly.csv`, `_BL_composition.csv` | MR1 5.1.2, Tables 47–49; PDD Table 51 |
 | 3 | `PIVOT_BL_carbon.R` | 1.1 | Forest carbon pools: above-ground, below-ground and dead wood | `_BL_carbon.csv` | MR1 Table 50; VM0034 BP1–BP5 |
 | 4 | `PIVOT_BL_hwp.R` | 1.0 | Carbon stored in harvested wood products | `_BL_hwp.csv` | VM0034 BP8–BP9, Table 9 |
