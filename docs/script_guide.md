@@ -4,7 +4,7 @@ This guide explains, block by block and in plain words, what each R script of th
 
 ## Script 1 – From Artemis volumes to adjusted growth curves
 
-Script 1 (`PIVOT_Artemis_AGB.R`, version 1.1) adjusts the generic biomass growth curve of the stratum to the forest actually measured in one instance, giving one curve per substratum (conifer, mixed, broadleaf).
+Script 1 (`Script1-PIVOT_Artemis_AGB.R`, version 1.1) adjusts the generic biomass growth curve of the stratum to the forest actually measured in one instance, giving one curve per substratum (conifer, mixed, broadleaf).
 
 **Goal.** The PDD gives one Chapman-Richards curve per stratum, built from national inventory plots (PDD Table 47). Each instance is different, so its own inventory is projected with Artemis, the projected volumes are turned into biomass, and the curve's maximum (b0) is fitted to them. The adjusted curve then describes how this instance grows.
 
@@ -18,7 +18,7 @@ Script 1 (`PIVOT_Artemis_AGB.R`, version 1.1) adjusts the generic biomass growth
 | `<Instance ID>_CR_models.csv` | Initial and adjusted b0, k and c of each substratum, with standard error, p-value, residual standard error and degrees of freedom | Audit trail; model tables of the monitoring report |
 | `<Instance ID>_run_log_CR.txt` | Run date, script version, input file name, size and MD5 checksum, R version and every parameter used | VVB, to trace and reproduce the run |
 
-**Equations.** Neither the PDD nor MR1 numbers these equations: the growth model is written as a formula in PDD Table 47 (MR1 Table 45), and the conversion between volume and biomass is described in the text (PDD p. 137, MR1 p. 147).
+**Equations.** The growth model is written as a formula in PDD Table 47 (MR1 Table 45), and the conversion between volume and biomass is described in the text (PDD p. 137, MR1 p. 147).
 
 Conversion of Artemis volume to above-ground biomass (AGB in t dry matter/ha, V in m3/ha, WD = wood density, BEF = biomass expansion factor):
 
@@ -36,7 +36,7 @@ Only b0 is adjusted to the instance; k and c stay as in PDD Table 47.
 
 ### Script 1 – Input data and references
 
-Script 1 reads one file, the Artemis output of the instance, and five parameter tables set at the top of the script; all but the starting ages come from the PDD.
+Script 1 reads one file, the Artemis output of the instance, and five parameter tables set at the top of the script; all but the starting ages come from the PDD. There is a template for this.
 
 **Input file.** `PIVOT_Artemis_output_template.xlsx`, filled for one instance. It holds the Instance ID, the stratum, and one block per substratum (Broadleaf, Mixed, Conifer). In each block, every Artemis population code (e.g. F30, F50, FJIN, FVIN) has two columns: the projection year and the commercial volume (m3/ha) that Artemis projects for that year.
 
