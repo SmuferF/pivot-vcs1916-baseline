@@ -1,6 +1,6 @@
 # PIVOT (VCS 1916) – Baseline calculation scripts
 
-R scripts that rebuild the baseline of the Quebec Forestry Sector Carbon Sequestration Grouped Project (PIVOT, VCS 1916, methodology VM0034 v2.0) for one instance at a time. They replace the PIVOT Excel tools with a reproducible chain whose every step can be traced by the VVB. By default the scripts follow the PDD and the first monitoring report (MR1, VCS v4.2); any departure is marked in the code as a PIVOT decision.
+R scripts that rebuild the baseline of the Quebec Forestry Sector Carbon Sequestration Grouped Project (PIVOT, VCS 1916, methodology VM0034 v2.0) for one instance at a time. The VVB can follow-this . By default the scripts follow the PDD and the first monitoring report (MR1, VCS v4.2); any departure is marked in the code as a PIVOT decision.
 
 ## The chain
 
